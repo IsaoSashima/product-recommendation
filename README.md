@@ -1,0 +1,2 @@
+# product-recommendation
+サンプルアプリ③対話型商品レコメンド生成AIアプリ
